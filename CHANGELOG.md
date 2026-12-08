@@ -1,6 +1,14 @@
 Changelog
 =========
 
+[1.14.1] - 2026-12-08
+--------------------
+
+### Other Changes
+
+- chore: Hide long output from a task (#420)
+- ci: bump github/codeql-action from 4.39.3 to 4.39.5 in the all-actions group (#421)
+
 [1.14.0] - 2026-11-23
 --------------------
 
